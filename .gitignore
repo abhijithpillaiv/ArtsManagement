@@ -1,0 +1,9 @@
+# Dependencies (root, backend, frontend, and any nested package)
+node_modules/
+**/node_modules/
+frontend/build/
+backend/public/image/*
+!backend/public/image/.gitkeep
+.env
+*.log
+.DS_Store

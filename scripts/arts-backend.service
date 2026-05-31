@@ -1,0 +1,17 @@
+[Unit]
+Description=School Arts Management System API and web UI
+After=network.target mongod.service
+Wants=mongod.service
+
+[Service]
+Type=simple
+User=artsapp
+Group=artsapp
+WorkingDirectory=/opt/school-arts-management-system/backend
+EnvironmentFile=/opt/school-arts-management-system/backend/.env
+ExecStart=/usr/bin/node ./bin/www
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
